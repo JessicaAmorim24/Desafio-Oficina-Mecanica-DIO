@@ -15,5 +15,6 @@ Narrativa:
 
 ---
 
-Resultado Final feito no MySQL Workbench: [Desafio Oficina Mecânica Refinado.pdf](https://github.com/user-attachments/files/27011243/Desafio.Oficina.Mecanica.Refinado.pdf)
+Resultado Final feito no MySQL Workbench: [Modelo Conceitual Oficina Mecânica DIO.pdf](https://github.com/user-attachments/files/27052054/Modelo.Conceitual.Oficina.Mecanica.DIO.pdf)
+
 
